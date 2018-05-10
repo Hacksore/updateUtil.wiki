@@ -1,1 +1,1 @@
-Welcome to the updateUtil wiki!
+## [Configuration](https://github.com/Hacksore/updateUtil/wiki/Configuration)
