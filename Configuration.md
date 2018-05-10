@@ -4,4 +4,3 @@ The configuration file is located at `/usr/local/updateUtil/config.json`.
 
 `version` Version of macOS that the pkg has
 
-`autoUpdate` TBD
